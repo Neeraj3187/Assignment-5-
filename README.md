@@ -3,7 +3,7 @@
 **Student Name:** Neeraj Joshi  
 **Roll No.:** 2401010044  
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_COLAB_LINK_HERE)
+[![Open In Colab](https://colab.research.google.com/github/APNA-USERNAME/Assignment-5-/blob/main/ENSP355_Capstone.ipynb)
 
 ## 🔐 Project Overview
 
